@@ -1,1 +1,1 @@
-This documentation is AI-generated with thorough human review.
+This documentation is LLM-generated with thorough human review.
