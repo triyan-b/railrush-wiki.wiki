@@ -45,4 +45,4 @@ You can't manually claim an enemy-held station — walking up to one is enough.
 
 ---
 ### Navigate to:
-### 🠈 [The Map](The-Map) · [Challenges](Challenges) 🠊
+### 🠈 [The Map](The-Map) | [Challenges](Challenges) 🠊

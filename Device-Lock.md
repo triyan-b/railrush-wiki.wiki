@@ -12,4 +12,4 @@ no reset that happens automatically when the game kicks off.
 
 ---
 ### Navigate to:
-### 🠈 [Chat](Chat) · [Audit Log](Audit-Log) 🠊
+### 🠈 [Chat](Chat) | [Audit Log](Audit-Log) 🠊

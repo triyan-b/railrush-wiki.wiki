@@ -6,3 +6,7 @@ app.
 The team holding the most stations when the game ends wins.
 
 <img src="assets/map.png" alt="drawing" width="300"/>
+
+---
+### Navigate to:
+### [Getting Started](Getting-Started) 🠊
