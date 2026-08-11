@@ -6,4 +6,4 @@ The scoreboard shows, for each team:
 
 ---
 ### Navigate to:
-### 🠈 [Audit Log](Audit-Log) | [Rules Recap](Rules-Recap) 🠊
+### < [Audit Log](Audit-Log) | [Rules Recap](Rules-Recap) >

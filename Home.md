@@ -9,4 +9,4 @@ The team holding the most stations when the game ends wins.
 
 ---
 ### Navigate to:
-### [Getting Started](Getting-Started) 🠊
+### [Getting Started](Getting-Started) >

@@ -6,4 +6,4 @@ it's the source of truth.
 
 ---
 ### Navigate to:
-### 🠈 [One Device Per Team](Device-Lock) | [Scoreboard](Scoreboard) 🠊
+### < [One Device Per Team](Device-Lock) | [Scoreboard](Scoreboard) >

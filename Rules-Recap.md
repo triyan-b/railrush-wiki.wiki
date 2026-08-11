@@ -19,4 +19,4 @@
 
 ---
 ### Navigate to:
-### 🠈 [Scoreboard](Scoreboard) | [Back to Home](Home)
+### < [Scoreboard](Scoreboard) | [Back to Home](Home)

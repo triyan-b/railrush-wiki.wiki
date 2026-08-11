@@ -11,4 +11,4 @@
 
 ---
 ### Navigate to:
-### 🠈 [Home](Home) | [The Map](The-Map) 🠊
+### < [Home](Home) | [The Map](The-Map) >
