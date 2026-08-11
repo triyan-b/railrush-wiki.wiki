@@ -9,13 +9,13 @@
     <img src="assets/claimedB.png" height="25"/>
 
 - A circle around each station shows the range you need to be within to interact with it.  
-<img src="assets/radius.png" height="100"/>
+  <img src="assets/radius.png" height="100"/>
 - You'll also see your live position and your opponents' live position on the map (grayed out if
   the signal is stale).  
-<img src="assets/player.png" height="50"/>
-<img src="assets/stale.png" height="50"/>
+  <img src="assets/player.png" height="50"/>
+  <img src="assets/stale.png" height="50"/>
 - More details about a team's position are available if you tap on their marker.  
-<img src="assets/playerMarker.png" height="150"/>
+  <img src="assets/playerMarker.png" height="150"/>
 
 
 ---

@@ -3,7 +3,7 @@ Stations are the heart of the game — this is what determines who wins. There a
 ## Reinforcing your own station, or claiming an unclaimed one
 
 **To claim a station, you need to:**
-- Physically be within **150m** a station that is unclaimed or that you own.
+- Physically be within **150m** of a station that is unclaimed or that you own.
 - Be moving at roughly walking speed or slower — you can't claim a station while riding a train
   through it, only when you're actually there.
 - Have a decent, recent GPS signal (the app will tell you if your signal is too weak or stale).

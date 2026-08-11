@@ -13,7 +13,7 @@ a specific station, some doable anywhere). Completing them earns your team coins
    <img src="assets/request.png" width="250"/>
 4. **The other team has to approve it** — you can't approve your own team's submission. If they
    approve, you get the coin reward. If they reject it, that challenge is closed to you for good
-   (though the other team can still attempt it, unless they've also given up on or failed it).
+   (though the other team can still attempt it, unless they've also given up on or failed it).  
    <img src="assets/approve.png" width="250"/>
 5. You can also forfeit a challenge you've started, but doing so means you can't try that one
    again either.
@@ -44,15 +44,15 @@ title: Challenge States (Global Perspective)
 ---
 stateDiagram-v2
    [*] --> AVAILABLE
-   state if_both <<choice>>
-   if_both --> AVAILABLE: One team forfeited/rejected
-   if_both --> UNAVAILABLE: Both teams forfeited/rejected
+   state ? <<choice>>
+   ? --> AVAILABLE: One team forfeited/rejected
+   ? --> UNAVAILABLE: Both teams forfeited/rejected
    
    AVAILABLE --> STARTED: Start
    STARTED --> AWAITING_APPROVAL: Request approval
    AWAITING_APPROVAL --> COMPLETED: Approve
-   STARTED --> if_both: Forfeit
-   AWAITING_APPROVAL --> if_both: Reject
+   STARTED --> ?: Forfeit
+   AWAITING_APPROVAL --> ?: Reject
    COMPLETED --> [*]
    UNAVAILABLE --> [*]
 ```
