@@ -4,7 +4,7 @@ Every station claim, auto-claim, and challenge action is recorded in a shared, l
 both teams can see. If there's ever a dispute about who claimed what and when, check there first —
 it's the source of truth.
 
-📸 *[Screenshot: Log tab feed]*
+<img src="assets/log.png" width="300"/>
 
 ---
 ⬅ [One Device Per Team](Device-Lock) · ➡ [Scoreboard](Scoreboard)

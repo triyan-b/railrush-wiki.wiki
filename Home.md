@@ -7,7 +7,7 @@ app.
 
 The team holding the most stations when the game ends wins.
 
-📸 *[Screenshot: the live map with stations claimed by both teams]*
+<img src="assets/map.png" alt="drawing" width="300"/>
 
 ## Table of contents
 

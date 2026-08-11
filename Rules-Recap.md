@@ -1,5 +1,6 @@
 # Rules Recap
 
+- You must own the most stations at the end of the allotted time to win and have a non-negative coin balance.
 - Be within 150m of a station, moving slowly, with a good GPS signal, to interact with it.
 - Your own/unclaimed stations are claimed manually through the dialog; enemy stations flip
   **automatically** after a 5-second grace period once you're in range — leave in time if you don't

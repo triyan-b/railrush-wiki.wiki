@@ -1,29 +1,31 @@
 # Claiming Stations
 
-Stations are the heart of the game — this is what determines who wins. There are two different ways
-a station changes hands, depending on whether it's already yours.
+Stations are the heart of the game — this is what determines who wins. There are two different cases to consider here.
 
 ## Reinforcing your own station, or claiming an unclaimed one
 
-**To interact with a station, you need to:**
-- Physically be within **150m** of it.
+**To claim a station, you need to:**
+- Physically be within **150m** a station that is unclaimed or that you own.
 - Be moving at roughly walking speed or slower — you can't claim a station while riding a train
   through it, only when you're actually there.
 - Have a decent, recent GPS signal (the app will tell you if your signal is too weak or stale).
+- Have spent less than the maximum amount on the station (see below)
 
-If you can't interact with a station yet, the map popup will tell you why right there (too far
-away, moving too fast, weak GPS signal, etc.) before you even try to open the claim dialog. Once you
-can, open the station on the map and choose how many coins to spend, up to a limit shown in the
-dialog. The dialog shows you exactly what your coin balance and the station's total will look like
-afterward, and will warn you clearly if you're about to overspend (see below).
+If you can't interact with a station yet, the map popup will tell you why right there before you even try to open the claim dialog.
 
-- Once a station's value reaches a multiple of 5 under your team's control, you can't add more to it
-  yourself — the other team has to be the next one to interact with it before it can be reinforced
-  again.
+<img src="assets/tooFar.png" width="250"/>
 
-📸 *[Screenshot: claim dialog showing coin spend and balance preview]*
+Once you can click claim, choose how many coins to spend, up to a limit shown in the dialog.
+The dialog shows you exactly what your coin balance and the station's total will look like
+afterward, and will warn you clearly if you're about to overspend.
 
-## Taking a station from the other team — this happens automatically
+<img src="assets/claimDialog.png" width="250"/>
+
+> Once a station's value reaches a multiple of 5 under your team's control, you can't add more to it yourself
+> — the other team has to be the next one to interact with it before it can be reinforced again.
+
+
+## Auto-claiming a station from the other team
 
 You can't manually claim an enemy-held station — walking up to one is enough.
 
@@ -32,7 +34,7 @@ You can't manually claim an enemy-held station — walking up to one is enough.
 2. If you leave the radius before the countdown finishes, nothing happens — no coins spent, no
    claim made.
 3. If you're still in range when it hits zero, the station **automatically flips to your team**,
-   costing just enough coins to take it. There's nothing to tap — it just happens.
+   costing you the station's current value plus 1 coin. There's nothing to tap — it just happens.
 4. **If you can't afford it, you'll go into coin debt** — your balance can go negative, and the
    coins you couldn't cover go to the other team. This is intentional: pushing into enemy territory
    you can't afford to hold is meant to sting, so don't wander through enemy territory carelessly if
@@ -41,7 +43,7 @@ You can't manually claim an enemy-held station — walking up to one is enough.
    either team) can auto-claim it again during that window, even standing right on it. This stops it
    from flipping back and forth chaotically if both teams happen to be nearby at once.
 
-📸 *[Screenshot: auto-claim countdown snackbar]*
+<img src="assets/autoClaim.png" width="450"/>
 
 ---
 ⬅ [The Map](The-Map) · ➡ [Challenges](Challenges)
