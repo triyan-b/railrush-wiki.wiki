@@ -20,4 +20,4 @@
 
 ---
 ### Navigate to:
-< [Getting Started](Getting-Started) | > [Claiming Stations](Claiming-Stations)
+< [Getting Started](Getting-Started) | [Claiming Stations](Claiming-Stations) >
