@@ -1,5 +1,3 @@
-# One Device Per Team
-
 **The very first device your team logs in with becomes your team's locked device
 permanently.** This stops a team from splitting up and logging into the same account on multiple
 phones to be "in two places at once." Make sure the right person, on the right phone, is the one

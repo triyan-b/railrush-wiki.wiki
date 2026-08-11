@@ -1,5 +1,3 @@
-# Claiming Stations
-
 Stations are the heart of the game — this is what determines who wins. There are two different cases to consider here.
 
 ## Reinforcing your own station, or claiming an unclaimed one

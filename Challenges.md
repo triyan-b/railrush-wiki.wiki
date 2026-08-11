@@ -1,5 +1,3 @@
-# Challenges
-
 Alongside station control, there's a running list of challenges scattered around town (some tied to
 a specific station, some doable anywhere). Completing them earns your team coins.  
 

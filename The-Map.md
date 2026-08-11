@@ -1,5 +1,3 @@
-# The Map
-
 - Every train station in the play area shows up as a colored square marker
   - Unclaimed:  
     <img src="assets/unclaimed.png" height="25"/>

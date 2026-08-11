@@ -1,5 +1,3 @@
-# Scoreboard
-
 The scoreboard shows, for each team:
 - **Stations held** (the number that actually decides the game)
 - **Current coin balance** (must be non-negative to claim victory)

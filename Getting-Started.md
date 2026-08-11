@@ -1,5 +1,3 @@
-# Getting Started
-
 1. Sign up in the app with your email or log in with Google.  
    <img src="assets/auth.png" alt="drawing" width="300"/>
 2. Once you're assigned a team, log in and you'll see the live map, score, the list of challenges etc.  
