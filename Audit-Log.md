@@ -5,4 +5,5 @@ it's the source of truth.
 <img src="assets/log.png" width="300"/>
 
 ---
-⬅ [One Device Per Team](Device-Lock) · ➡ [Scoreboard](Scoreboard)
+### Navigate to:
+### 🠈 [One Device Per Team](Device-Lock) · [Scoreboard](Scoreboard) 🠊

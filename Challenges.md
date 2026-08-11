@@ -58,4 +58,5 @@ stateDiagram-v2
 ```
 
 ---
-⬅ [Claiming Stations](Claiming-Stations) · ➡ [Chat](Chat)
+### Navigate to:
+### 🠈 [Claiming Stations](Claiming-Stations) · [Chat](Chat) 🠊

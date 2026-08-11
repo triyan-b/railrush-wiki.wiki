@@ -18,4 +18,5 @@
   not on, don't spoof your location.
 
 ---
-⬅ [Scoreboard](Scoreboard) · [Back to Home](Home)
+### Navigate to:
+### 🠈 [Scoreboard](Scoreboard)· [Back to Home](Home)

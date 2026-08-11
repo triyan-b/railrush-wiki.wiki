@@ -5,4 +5,5 @@ attachments. Use it to send challenge proof and for any trash talk you're inclin
 
 
 ---
-⬅ [Challenges](Challenges) · ➡ [One Device Per Team](Device-Lock)
+### Navigate to:
+### 🠈 [Challenges](Challenges) · [One Device Per Team](Device-Lock) 🠊

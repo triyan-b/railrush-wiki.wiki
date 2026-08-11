@@ -11,4 +11,5 @@ no reset that happens automatically when the game kicks off.
 <img src="assets/lock.png" width="300"/>
 
 ---
-⬅ [Chat](Chat) · ➡ [Audit Log](Audit-Log)
+### Navigate to:
+### 🠈 [Chat](Chat) · [Audit Log](Audit-Log) 🠊

@@ -5,4 +5,5 @@ The scoreboard shows, for each team:
 <img src="assets/score.png" width="300"/>
 
 ---
-⬅ [Audit Log](Audit-Log) · ➡ [Rules Recap](Rules-Recap)
+### Navigate to:
+### 🠈 [Audit Log](Audit-Log) · [Rules Recap](Rules-Recap) 🠊

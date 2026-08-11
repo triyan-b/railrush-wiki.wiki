@@ -19,4 +19,5 @@
 
 
 ---
-⬅ [Getting Started](Getting-Started) · ➡ [Claiming Stations](Claiming-Stations)
+### Navigate to:
+🠈 [Getting Started](Getting-Started) · 🠊 [Claiming Stations](Claiming-Stations)

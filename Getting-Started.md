@@ -10,4 +10,5 @@
    <img src="assets/lock.png" alt="drawing" width="300"/>
 
 ---
-⬅ [Home](Home) · ➡ [The Map](The-Map)
+### Navigate to:
+### 🠈 [Home](Home) · [The Map](The-Map) 🠊
