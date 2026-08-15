@@ -6,7 +6,7 @@
 - [Claiming Stations](Claiming-Stations)
 - [Challenges](Challenges)
 - [Chat](Chat)
-- [One Device Per Team](Device-Lock)
+- [Device Lock](Device-Lock)
 - [Audit Log](Audit-Log)
 - [Scoreboard](Scoreboard)
 - [Rules Recap](Rules-Recap)

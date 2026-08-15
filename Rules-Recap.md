@@ -11,7 +11,7 @@
 - One challenge in progress at a time; a rejected or forfeited challenge is closed to your team
   permanently.
 - Challenge approvals must come from the opposing team, never your own.
-- Each team account is locked to one device once first used — switching devices without getting it
+- Each team leader is locked to one device once first used — switching devices without getting it
   reset will lock you out of the whole app.
 - Check the shared Log tab to settle any "who did what, when" questions.
 - Play honestly — this game runs on trust. Don't fake challenge proof, don't play as a team you're
